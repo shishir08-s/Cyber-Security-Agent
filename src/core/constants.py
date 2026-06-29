@@ -1,0 +1,7 @@
+APP_NAME = "CyberMentor AI"
+
+APP_VERSION = "0.1.0"
+
+WINDOW_WIDTH = 1400
+
+WINDOW_HEIGHT = 850

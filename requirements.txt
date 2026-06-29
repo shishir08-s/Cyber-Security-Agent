@@ -1,0 +1,11 @@
+PySide6>=6.9.0
+python-dotenv
+SQLAlchemy
+requests
+httpx
+pydantic
+rich
+markdown
+Pillow
+GitPython
+PyGithub
