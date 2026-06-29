@@ -32,7 +32,7 @@ from src.pages import (
     GitHubPage,
     SettingsPage,
 )
-
+from src.navigation import Navigator
 
 class MainWindow(QMainWindow):
 
@@ -42,7 +42,7 @@ class MainWindow(QMainWindow):
         self.setWindowTitle(APP_NAME)
         self.resize(WINDOW_WIDTH, WINDOW_HEIGHT)
         self.setStyleSheet(THEME)
-
+        self.navigator = Navigator()
         self.setup_ui()
 
     def setup_ui(self):
@@ -99,6 +99,8 @@ class MainWindow(QMainWindow):
         self.pages.addWidget(self.github)
         self.pages.addWidget(self.settings)
 
+        self.navigator.set_pages(self.pages)
+        
         right_layout.addWidget(self.pages)
 
         root_layout.addLayout(right_layout)
