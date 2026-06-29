@@ -20,7 +20,17 @@ from src.core.constants import (
 from src.app.theme import THEME
 
 from src.widgets import Sidebar, TopBar
-from src.pages import DashboardPage
+from src.pages import (
+    DashboardPage,
+    AIMentorPage,
+    RoadmapPage,
+    KaliPage,
+    ProjectsPage,
+    LabsPage,
+    NotesPage,
+    GitHubPage,
+    SettingsPage,
+)
 
 
 class MainWindow(QMainWindow):
@@ -62,9 +72,25 @@ class MainWindow(QMainWindow):
         # Pages
         self.pages = QStackedWidget()
 
-        self.dashboard = DashboardPage()
+      self.dashboard = DashboardPage()
+self.ai_mentor = AIMentorPage()
+self.roadmap = RoadmapPage()
+self.kali = KaliPage()
+self.projects = ProjectsPage()
+self.labs = LabsPage()
+self.notes = NotesPage()
+self.github = GitHubPage()
+self.settings = SettingsPage()
 
-        self.pages.addWidget(self.dashboard)
+self.pages.addWidget(self.dashboard)
+self.pages.addWidget(self.ai_mentor)
+self.pages.addWidget(self.roadmap)
+self.pages.addWidget(self.kali)
+self.pages.addWidget(self.projects)
+self.pages.addWidget(self.labs)
+self.pages.addWidget(self.notes)
+self.pages.addWidget(self.github)
+self.pages.addWidget(self.settings)
 
         right_layout.addWidget(self.pages)
 
@@ -77,3 +103,7 @@ class MainWindow(QMainWindow):
         status = QStatusBar()
         status.showMessage("Ready")
         self.setStatusBar(status)
+        for index, button in enumerate(self.sidebar.buttons):
+    button.clicked.connect(
+        lambda checked, i=index: self.pages.setCurrentIndex(i)
+    )
