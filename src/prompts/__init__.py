@@ -1,0 +1,1 @@
+from .cyber_prompt import SYSTEM_PROMPT

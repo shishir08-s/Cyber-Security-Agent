@@ -32,7 +32,9 @@ from src.pages import (
     GitHubPage,
     SettingsPage,
 )
+
 from src.navigation import Navigator
+
 
 class MainWindow(QMainWindow):
 
@@ -42,7 +44,9 @@ class MainWindow(QMainWindow):
         self.setWindowTitle(APP_NAME)
         self.resize(WINDOW_WIDTH, WINDOW_HEIGHT)
         self.setStyleSheet(THEME)
+
         self.navigator = Navigator()
+
         self.setup_ui()
 
     def setup_ui(self):
@@ -69,7 +73,6 @@ class MainWindow(QMainWindow):
 
         right_layout = QVBoxLayout()
 
-        # Top Bar
         self.topbar = TopBar()
         right_layout.addWidget(self.topbar)
 
@@ -99,8 +102,6 @@ class MainWindow(QMainWindow):
         self.pages.addWidget(self.github)
         self.pages.addWidget(self.settings)
 
-        self.navigator.set_pages(self.pages)
-        
         right_layout.addWidget(self.pages)
 
         root_layout.addLayout(right_layout)
@@ -114,10 +115,30 @@ class MainWindow(QMainWindow):
         self.setStatusBar(status)
 
         # ==========================
-        # Navigation
+        # Navigator
         # ==========================
+
+        self.navigator.set_pages(self.pages)
+
+        # ==========================
+        # Signals
+        # ==========================
+
+        self.roadmap.lesson_requested.connect(
+            self.open_lesson
+        )
 
         for index, button in enumerate(self.sidebar.buttons):
             button.clicked.connect(
                 lambda checked=False, i=index: self.pages.setCurrentIndex(i)
             )
+
+    # =====================================
+    # Roadmap -> AI Mentor
+    # =====================================
+
+    def open_lesson(self, topic):
+
+        self.pages.setCurrentWidget(self.ai_mentor)
+
+        self.ai_mentor.start_lesson(topic)

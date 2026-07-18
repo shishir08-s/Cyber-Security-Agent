@@ -7,3 +7,4 @@ from .labs import LabsPage
 from .notes import NotesPage
 from .github import GitHubPage
 from .settings import SettingsPage
+from .roadmap_page import RoadmapPage

@@ -1,0 +1,161 @@
+{
+    "Foundation": [
+        {
+            "id": "networking",
+            "title": "Networking Fundamentals",
+            "status": "completed",
+            "difficulty": "Beginner",
+            "xp": 20
+        },
+        {
+            "id": "linux",
+            "title": "Linux Fundamentals",
+            "status": "completed",
+            "difficulty": "Beginner",
+            "xp": 20
+        },
+        {
+            "id": "python",
+            "title": "Python for Cybersecurity",
+            "status": "current",
+            "difficulty": "Beginner",
+            "xp": 30
+        },
+        {
+            "id": "git",
+            "title": "Git & GitHub",
+            "status": "locked",
+            "difficulty": "Beginner",
+            "xp": 20
+        }
+    ],
+
+    "Web Security": [
+        {
+            "id": "http",
+            "title": "HTTP & HTTPS",
+            "status": "locked",
+            "difficulty": "Beginner",
+            "xp": 20
+        },
+        {
+            "id": "sqli",
+            "title": "SQL Injection",
+            "status": "locked",
+            "difficulty": "Intermediate",
+            "xp": 40
+        },
+        {
+            "id": "xss",
+            "title": "Cross Site Scripting (XSS)",
+            "status": "locked",
+            "difficulty": "Intermediate",
+            "xp": 40
+        },
+        {
+            "id": "csrf",
+            "title": "CSRF",
+            "status": "locked",
+            "difficulty": "Intermediate",
+            "xp": 40
+        },
+        {
+            "id": "fileupload",
+            "title": "File Upload Vulnerabilities",
+            "status": "locked",
+            "difficulty": "Advanced",
+            "xp": 50
+        }
+    ],
+
+    "Network Security": [
+        {
+            "id": "nmap",
+            "title": "Nmap",
+            "status": "locked",
+            "difficulty": "Beginner",
+            "xp": 30
+        },
+        {
+            "id": "wireshark",
+            "title": "Wireshark",
+            "status": "locked",
+            "difficulty": "Intermediate",
+            "xp": 40
+        },
+        {
+            "id": "metasploit",
+            "title": "Metasploit",
+            "status": "locked",
+            "difficulty": "Advanced",
+            "xp": 60
+        }
+    ],
+
+    "Active Directory": [
+        {
+            "id": "ad",
+            "title": "Active Directory Basics",
+            "status": "locked",
+            "difficulty": "Intermediate",
+            "xp": 50
+        }
+    ],
+
+    "Digital Forensics": [
+        {
+            "id": "forensics",
+            "title": "Digital Forensics Fundamentals",
+            "status": "locked",
+            "difficulty": "Intermediate",
+            "xp": 50
+        }
+    ],
+
+    "Malware Analysis": [
+        {
+            "id": "malware",
+            "title": "Malware Fundamentals",
+            "status": "locked",
+            "difficulty": "Advanced",
+            "xp": 60
+        }
+    ],
+
+    "Reverse Engineering": [
+        {
+            "id": "reverse",
+            "title": "Reverse Engineering Basics",
+            "status": "locked",
+            "difficulty": "Advanced",
+            "xp": 70
+        }
+    ],
+
+    "Cloud Security": [
+        {
+            "id": "aws",
+            "title": "AWS Security",
+            "status": "locked",
+            "difficulty": "Intermediate",
+            "xp": 50
+        }
+    ],
+
+    "Job Preparation": [
+        {
+            "id": "resume",
+            "title": "Resume & Portfolio",
+            "status": "locked",
+            "difficulty": "Beginner",
+            "xp": 20
+        },
+        {
+            "id": "interview",
+            "title": "Cybersecurity Interview Preparation",
+            "status": "locked",
+            "difficulty": "Advanced",
+            "xp": 50
+        }
+    ]
+}
